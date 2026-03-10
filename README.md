@@ -50,21 +50,6 @@ Match accepted (confidence: 0.85)
 
 Results are cached (24h for matches, 7 days for LLM responses) to minimize API calls.
 
-## Development
-
-```bash
-# Install dependencies
-npm install
-
-# Build the extension
-npm run build
-
-# Load in Chrome
-# 1. Go to chrome://extensions
-# 2. Enable "Developer mode"
-# 3. Click "Load unpacked"
-# 4. Select the dist/ folder
-```
 
 ## Screenshots
 
